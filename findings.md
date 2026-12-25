@@ -1,19 +1,25 @@
 # Findings
 
 ## Histogram of Popularity
-Most tracks cluster between 40–60 popularity, with a large spike at 0 popularity (likely tracks that never gained traction). Very few songs reach 80+ popularity, showing extreme success is rare.
+
+The dataset contains 6,096 tracks with valid popularity scores. Popularity ranges from 0 to 93, with a median of 43 and an average of approximately 36.31. The dataset also contains a substantial number of zero-popularity tracks.
 
 ## Histogram (Excluding Zeros)
-Removing zero-popularity tracks makes the distribution clearer: popularity still centers around the 40–60 range, meaning the majority of “real” songs fall into average popularity.
 
-## Danceability vs Popularity
-There is a weak positive relationship: songs with higher danceability tend to be slightly more popular. However, it’s not a strong predictor on its own.
+After excluding tracks with zero popularity, the distribution focuses on tracks with a recorded popularity score above zero. This makes it easier to examine the popularity distribution among those tracks.
 
-## Energy vs Popularity
-Similarly, energy has a mild positive relationship with popularity. Highly energetic songs are somewhat more likely to be popular, but again, it’s not the only factor.
+## Danceability vs. Popularity
+
+Danceability has a weak negative correlation with popularity (r = -0.117). This suggests that danceability has little linear relationship with track popularity in this dataset.
+
+## Energy vs. Popularity
+
+Energy has a weak negative correlation with popularity (r = -0.167). Although the relationship is negative, its strength is limited, suggesting energy alone is not a strong indicator of popularity.
 
 ## Correlation Heatmap
-Popularity correlates most strongly (but still moderately) with loudness, energy, and danceability. Features like acousticness and instrumentalness are negatively correlated with popularity — meaning purely acoustic or instrumental tracks usually don’t chart as high.
 
-## Average Popularity by Genre
-Some genres (like pop and rap) consistently show higher average popularity, while niche genres score lower. This suggests that genre plays a key role in driving mainstream success.
+Among the analyzed audio features, valence has the strongest negative correlation with popularity (r = -0.218). Acousticness has a weak positive correlation (r = 0.142), while loudness (r = -0.120), danceability (r = -0.117), and energy (r = -0.167) have weak negative correlations. Overall, the relationships are relatively weak.
+
+## Dataset Limitations
+
+The analysis uses a dataset of 6,097 rows, with one row missing a popularity value. Correlations describe associations, not causation. The results should not be interpreted as proof that any individual audio feature causes a track to become more or less popular.
