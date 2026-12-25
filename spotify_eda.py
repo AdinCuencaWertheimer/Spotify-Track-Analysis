@@ -7,7 +7,7 @@ import seaborn as sns
 
 # Project paths
 BASE_DIR = Path(__file__).resolve().parent
-DATA_PATH = BASE_DIR / "DATA_PATH = BASE_DIR / "spotify_tracks.csv""
+DATA_PATH = BASE_DIR / "spotify_tracks.csv"
 OUTPUT_DIR = BASE_DIR / "visualizations"
 
 OUTPUT_DIR.mkdir(exist_ok=True)
