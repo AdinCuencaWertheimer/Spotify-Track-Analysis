@@ -57,5 +57,29 @@ The analysis uses descriptive statistics, histograms, regression plots, and Pear
 
 Correlations describe associations rather than causation. Track popularity may be influenced by many factors beyond audio characteristics, and these results should be interpreted within the limitations of the dataset.
 
+## Running the Analysis
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AdinCuencaWertheimer/Spotify-Track-Analysis.git
+cd Spotify-Track-Analysis
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the analysis
+
+```bash
+python spotify_eda.py
+```
+
+The script reads `spotify_tracks.csv` and saves the generated visualizations in the `visualizations/` directory.
+
 ## Project Goals
+
 Develop practical experience in exploratory data analysis, statistical interpretation, data visualization, and Python-based data manipulation.
